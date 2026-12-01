@@ -43,10 +43,11 @@ To sketch the given drawing with dimensions using fusion 360 tool.
  15. Save the Final Project: Save the completed Fusion 360 design and drawing file with the appropriate project name
 
 ## SKETCHS
-![image](https://user-images.githubusercontent.com/113594316/198208087-87ed794e-5f1c-4583-82e0-f29699dfc305.png)
+<img width="1118" height="787" alt="Screenshot 2026-12-01 081336" src="https://github.com/user-attachments/assets/12f3cfaa-9101-411a-b757-86dd1013c501" />
 
 ## OUTPUT
-<img width="1920" height="1080" alt="Screenshot (8)" src="https://github.com/user-attachments/assets/dd558270-fd72-4d3d-ac22-0c9f4ec46203" />
+<img width="1017" height="727" alt="Screenshot 2026-12-01 082235" src="https://github.com/user-attachments/assets/ec5f9894-4982-41bd-adf2-473416bb49eb" />
+
 
 ## RESULT
 Thus the given sketch is drawn and drafted using fusion 360 tool.
